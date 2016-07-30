@@ -1,3 +1,5 @@
 # Voice controlled drone
 
-가나다라마바사
+## What you need
+* Amazon Echo
+* 3DR Solo
