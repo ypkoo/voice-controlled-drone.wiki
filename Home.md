@@ -9,4 +9,6 @@ _This work is based on Chris Synan's previous work, with few things modified. Yo
 * 3DR Solo
 * A laptop (or a Raspberry Pi)
 
-## 
+## Amazon IoT
+
+1. Go to https://console.aws.amazon.com/iot/
