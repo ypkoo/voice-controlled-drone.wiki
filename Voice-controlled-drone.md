@@ -117,9 +117,18 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 ## GCS setting / Lambda function update
 
 1. Clone ``https://github.com/ypkoo/voice-controlled-drone.git`` to your laptop (or Raspberry Pi).
-2. Place your certificate files at gcs/awsCerts and lambda/awsCerts.
-3. Modify gcs/conf.py and lambda/conf.py. They are self-explanatory.
-4. Now we need to upload lambda function.
+1. Run the following commands (using [virtualenv](https://virtualenvwrapper.readthedocs.io/en/latest/) is recommanded).
+
  ```
-pip install awscli
-``` 
+ sudo apt-get install python-pip python-dev
+ pip install dronekit
+ pip install paho-mqtt
+ ```
+1. Place your certificate files at gcs/awsCerts and lambda/awsCerts.
+1. Modify gcs/conf.py and lambda/conf.py. They are self-explanatory.
+1. Now we need to upload lambda function.
+ * Go to http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-set-up.html and follow its instructions to set up your aws cli environment.
+ * Modify your lambda/upload.sh file. It's self-explanatory.
+ * Run ``./upload.sh``
+
+## Solo setting
