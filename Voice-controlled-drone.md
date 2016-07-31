@@ -114,8 +114,12 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 
 5. Select 'Lambda ARN' as your endpoint. Enter your ARN of your lambda function that you just created and click 'Next'.
 
-## GCS setting
+## GCS setting / Lambda function update
 
 1. Clone ``https://github.com/ypkoo/voice-controlled-drone.git`` to your laptop (or Raspberry Pi).
 2. Place your certificate files at gcs/awsCerts and lambda/awsCerts.
 3. Modify gcs/conf.py and lambda/conf.py. They are self-explanatory.
+4. Now we need to upload lambda function.
+ ```
+pip install awscli
+``` 
