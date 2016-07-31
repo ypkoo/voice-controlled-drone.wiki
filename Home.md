@@ -110,4 +110,5 @@ _Note your ARN at right upper corner. You will need this later._
 
 ## GCS setting
 
-1. Clone 
+1. Clone ``https://github.com/ypkoo/voice-controlled-drone.git`` to your laptop (or Raspberry Pi).
+2. 
