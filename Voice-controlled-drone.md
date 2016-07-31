@@ -12,7 +12,8 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 
 1. Go to https://console.aws.amazon.com/iot/
 2. Click 'Create a Resource' and click 'Create a thing'. Enter your thing's name and click 'Create'.
- _Note your REST API and MQTT topic at the right sidebar. You will need this later._
+
+ _Note your REST API endpoint and MQTT topic at the right sidebar. You will need this later._
  ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/thing_detail.png)
 3. Click 'Create a certificate'. Check 'Activate' checkbox, and click '1-Click certificate create'. Download the public key, private key, and certificate.
 4. Click the certificate that you just created, and click 'Actions' dropdown menu and click 'Attach a thing'.
@@ -116,4 +117,5 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 ## GCS setting
 
 1. Clone ``https://github.com/ypkoo/voice-controlled-drone.git`` to your laptop (or Raspberry Pi).
-2. 
+2. Place your certificate files at gcs/awsCerts and lambda/awsCerts.
+3. Modify gcs/conf.py and lambda/conf.py. They are self-explanatory.
