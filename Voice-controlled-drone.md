@@ -134,3 +134,5 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
  * Run ``./upload.sh``
 
 ## Solo setting
+
+1. Go to https://dev.3dr.com/. 
