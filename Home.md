@@ -23,9 +23,7 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 
 1. Go to https://console.aws.amazon.com/lambda/
 2. Click 'Create a Lambda function', and click 'Next'.
-3. Select 'AWS IoT' as your trigger. Check 'Enable trigger' checkbox and click 'Next'.
-
-![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/configure_triggers.png)
+3. Select 'AWS IoT' as your trigger. Check 'Enable trigger' checkbox and click 'Next'.![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/configure_triggers.png)
 
 4. Enter your lambda function name. Choose Python 2.7 as your runtime.
 5. Set your role as below and click 'Next'. Click 'Create function'.
@@ -36,4 +34,69 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 
 1. Go to https://developer.amazon.com/
 2. Click 'Alexa' menu, and click 'Create an Alexa skill now' at right sidebar. Click 'Add a new skill'.
-3. 
+3. Fill up Alexa skill information as you want. Click 'Next'. ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/alexa_info.png)
+4. Copy the intent schema and sample utterances below and paste into corresponding text fields.
+```
+ {
+   "intents":[
+      {
+         "intent":"Go",
+         "slots":[
+            {
+               "name":"Direction",
+               "type":"LITERAL"
+            },
+            {
+               "name":"Distance",
+               "type":"NUMBER"
+            },
+            {
+               "name":"Unit",
+               "type":"LITERAL"
+            }
+         ]
+      },
+      {
+         "intent":"Command",
+         "slots":[
+            {
+               "name":"Task",
+               "type":"LITERAL"
+            }
+         ]
+      },
+      {
+         "intent":"Turn",
+         "slots":[
+            {
+               "name":"Direction",
+               "type":"LITERAL"
+            },
+            {
+               "name":"Rotation",
+               "type":"NUMBER"
+            }
+         ]
+      }
+   ]
+}
+```
+```
+Go go {forward | Direction} {ten | Distance} {feet | Unit}
+Go go {backward | Direction} {three | Distance} {yards | Unit}
+Go go {up | Direction} {twenty five | Distance} {meters | Unit}
+Go go {down | Direction} {one | Distance} {foot | Unit}
+Go go {left | Direction} {fifteen | Distance} {yard | Unit}
+Go go {right | Direction} {two | Distance} {meter | Unit}
+Go go {back | Direction} {four | Distance} {feet | Unit}
+Go go {straight | Direction} {five | Distance} {feet | Unit}
+Command command {Launch | Task}
+Command command {Land | Task}
+Command command {Return to Launch | Task}
+Command command {Stay | Task}
+Command command {Hold | Task}
+Turn turn {right|Direction} {ninety | Rotation} degrees
+Turn turn {left | Direction} {forty five | Rotation} degrees
+Turn turn {right|Direction}
+Turn turn {left|Direction}
+```
