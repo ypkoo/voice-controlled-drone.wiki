@@ -17,4 +17,4 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 4. Click the certificate that you just created, and click 'Actions' dropdown menu and click 'Attach a thing'.
 5. Enter your thing's name and click 'Attach'.
 6. Click 'Create a Resource' and click 'Create a policy'. Enter your policy name. 
-![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/create_policy.png)
+![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/create_policy.png)
