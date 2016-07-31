@@ -135,4 +135,13 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 
 ## Solo setting
 
-1. Go to https://dev.3dr.com/. 
+1. Go to https://dev.3dr.com/
+1. Follow its instructions so you are ready to run gcs/gcs.py.
+
+ _You may need 2 WiFi interfaces, 1 for accessing Solo and 1 for accessing the internet. Or you can access internet using ``solo wifi`` command. Read "solo Command Line Tool" section from the above url._
+
+## Fly
+
+1. Get your Solo and laptop ready.
+1. cd to gcs/ directory, and run ``./gcs.py --connect solo``.
+1. Enjoy!
