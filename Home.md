@@ -29,14 +29,17 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 5. Set your role as below and click 'Next'. Click 'Create function'.
 ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/lambda_setting.png)
 
+_Note your ARN at right upper corner. You will need this later._
 
 ## Alexa skills kit setting
 
 1. Go to https://developer.amazon.com/
 2. Click 'Alexa' menu, and click 'Create an Alexa skill now' at right sidebar. Click 'Add a new skill'.
 3. Fill up Alexa skill information as you want. Click 'Next'. ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/alexa_info.png)
-4. Copy the intent schema and sample utterances below and paste into corresponding text fields.
-```
+4. Copy the intent schema and sample utterances below and paste into corresponding text fields. Click 'Next'. 
+     
+ **Intent Schema**  
+ ```  
  {
    "intents":[
       {
@@ -80,23 +83,31 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
       }
    ]
 }
-```
-```
-Go go {forward | Direction} {ten | Distance} {feet | Unit}
-Go go {backward | Direction} {three | Distance} {yards | Unit}
-Go go {up | Direction} {twenty five | Distance} {meters | Unit}
-Go go {down | Direction} {one | Distance} {foot | Unit}
-Go go {left | Direction} {fifteen | Distance} {yard | Unit}
-Go go {right | Direction} {two | Distance} {meter | Unit}
-Go go {back | Direction} {four | Distance} {feet | Unit}
-Go go {straight | Direction} {five | Distance} {feet | Unit}
-Command command {Launch | Task}
-Command command {Land | Task}
-Command command {Return to Launch | Task}
-Command command {Stay | Task}
-Command command {Hold | Task}
-Turn turn {right|Direction} {ninety | Rotation} degrees
-Turn turn {left | Direction} {forty five | Rotation} degrees
-Turn turn {right|Direction}
-Turn turn {left|Direction}
-```
+ ```  
+    
+ **Sample Utterances**  
+ ```  
+ Go go {forward | Direction} {ten | Distance} {feet | Unit}
+ Go go {backward | Direction} {three | Distance} {yards | Unit}
+ Go go {up | Direction} {twenty five | Distance} {meters | Unit}
+ Go go {down | Direction} {one | Distance} {foot | Unit}
+ Go go {left | Direction} {fifteen | Distance} {yard | Unit}
+ Go go {right | Direction} {two | Distance} {meter | Unit}
+ Go go {back | Direction} {four | Distance} {feet | Unit}
+ Go go {straight | Direction} {five | Distance} {feet | Unit}
+ Command command {Launch | Task}
+ Command command {Land | Task}
+ Command command {Return to Launch | Task}
+ Command command {Stay | Task}
+ Command command {Hold | Task}
+ Turn turn {right|Direction} {ninety | Rotation} degrees
+ Turn turn {left | Direction} {forty five | Rotation} degrees
+ Turn turn {right|Direction}
+ Turn turn {left|Direction}
+ ```   
+
+5. Select 'Lambda ARN' as your endpoint. Enter your ARN of your lambda function that you just created and click 'Next'.
+
+## GCS setting
+
+1. Clone 
