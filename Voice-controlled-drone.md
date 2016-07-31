@@ -41,7 +41,9 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 
 1. Go to https://developer.amazon.com/
 2. Click 'Alexa' menu, and click 'Create an Alexa skill now' at right sidebar. Click 'Add a new skill'.
-3. Fill up Alexa skill information as you want. Click 'Next'. ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/alexa_info.png)
+3. Fill up Alexa skill information as you want. Click 'Next'. 
+ ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/alexa_info.png)
+ _Note your application ID. You will need this later._
 4. Copy the intent schema and sample utterances below and paste into corresponding text fields. Click 'Next'. 
      
  **Intent Schema**  
