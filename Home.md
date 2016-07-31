@@ -26,10 +26,13 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 3. Select 'AWS IoT' as your trigger. Check 'Enable trigger' checkbox and click 'Next'.
 
 ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/configure_triggers.png)
-4. Enter your lambda function name. Choose Python 2.7 as your runtime.
+4.  Enter your lambda function name. Choose Python 2.7 as your runtime.
 5. Set your role as below and click 'Next'. Click 'Create function'.
 ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/lambda_setting.png)
 
 
 ## Alexa skills kit setting
 
+1. Go to https://developer.amazon.com/
+2. Click 'Alexa' menu, and click 'Create an Alexa skill now' at right sidebar. Click 'Add a new skill'.
+3. 
