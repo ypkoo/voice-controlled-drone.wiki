@@ -1,4 +1,3 @@
-# Voice controlled drone
 
 This instruction explains how to control a drone with your voice. 
 
