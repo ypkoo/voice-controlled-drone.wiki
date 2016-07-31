@@ -6,6 +6,9 @@ _Note: This work is based on Chris Synan's previous work, with few things modifi
 ## Overall structure
 ![](https://github.com/ypkoo/voice-controlled-drone/blob/master/wiki/images/overall_structure.PNG)
 
+## Table of contents
+* [What you need](#what you need)
+
 ## What you need
 * Amazon Echo
 * 3DR Solo
